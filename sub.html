@@ -22,36 +22,39 @@
         <link rel="stylesheet" href="css/reset.css">
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="css/sub.css">
+        <link rel="stylesheet" href="css/aos.css">
 
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
         <script src="js/jquery.min.js"></script>
         <script src="js/owl.carousel.js"></script>
         <script src="js/carousel.js"></script>
         <script src="js/jquery-ui.js"></script>
+        <script src="js/aos.js"></script>
+        <script defer src="js/aos_script.js"></script>
     </head>
     <body>
         <!-- header -->
         <header>
-            <h1 class="logo">
+            <h1 class="logo" data-aos="fade-up" data-aos-duration="600">
                 <a href="index.html"><img src="images/logo_white.png" alt="로고 이미지"></a>
             </h1><!-- logo -->
 
             <nav class="gnb">
                 <ul>
-                    <li><a href="sub.html">ABOUT</a></li>
-                    <li><a href="sub.html#project">PORTFOLIO</a></li>
-                    <li><a href="index.html#contact">CONTACT</a></li>
+                    <li data-aos="fade-up" data-aos-duration="600"><a href="sub.html">ABOUT</a></li>
+                    <li data-aos="fade-up" data-aos-duration="700"><a href="sub.html#project">PORTFOLIO</a></li>
+                    <li data-aos="fade-up" data-aos-duration="800"><a href="index.html#contact">CONTACT</a></li>
                 </ul>
             </nav><!-- gnb -->
         </header><!-- header -->
 
         <!-- sub_main -->
-        <div class="sub_main">
+        <div class="sub_main" data-aos="fade-up" data-aos-duration="1000">
             <p class="contents_titlte_small_bold_kr">WE ARE A CREATIVE VIDEO AGENCY TEAM AND A VISUAL STUDIO</p>
 
-            <div class="sub_main_contents">
+            <div class="sub_main_contents"  data-aos="fade-up" data-aos-duration="1200">
                 <div class="sub_main_box_wrap">
-                    <div class="sub_main_box">
+                    <div class="sub_main_box" >
                         <p class="sub_main_title">생의 찬미</p>
                         <p class="sub_main_article">한국의 채색화 특별전</p>
                     </div><!-- sub_main_box -->
@@ -89,7 +92,7 @@
 
         <!-- sub_contents_box_wrap -->
         <div class="sub_contents_box_wrap">
-            <div class="sub_contents_box">
+            <div class="sub_contents_box" data-aos="fade-up" data-aos-duration="1000">
                 <div class="sub_contents_01"></div>
                 
                 <div class="sub_contents_wrap">
@@ -98,9 +101,9 @@
                 </div><!-- sub_contents_wrap -->
             </div><!-- sub_contents_box -->
 
-            <div class="sub_contents_box sub_contents_04"></div><!-- sub_contents_box -->
+            <div class="sub_contents_box sub_contents_04" data-aos="fade-up" data-aos-duration="1200"></div><!-- sub_contents_box -->
 
-            <div class="sub_contents_box">
+            <div class="sub_contents_box" data-aos="fade-up" data-aos-duration="1400">
                 <div class="sub_contents_wrap">
                     <div class="sub_contents_05"></div>
                     <div class="sub_contents_06"></div>
@@ -111,7 +114,7 @@
         </div><!-- sub_contents_box_wrap -->
 
         <!-- project -->
-        <section class="project" id="project">
+        <section class="project" id="project" data-aos="fade-up" data-aos-duration="1000">
             <div class="project_intro">
                 <p class="project_title">PROJECT</p>
             </div><!-- project_intro -->
@@ -525,7 +528,7 @@
         </section><!-- project -->
 
         <!-- timeline -->
-        <section class="timeline">
+        <section class="timeline" data-aos="fade-up" data-aos-duration="1000">
             <p class="contents_title_large_en">Project Timeline</p>
 
             <div class="timeline_item_wrap">
@@ -597,7 +600,7 @@
         </section><!-- timeline -->
 
         <!-- hire -->
-        <section class="hire">
+        <section class="hire" data-aos="fade-up" data-aos-duration="1000">
             <p class="contents_title_large_en">Hire Us Now</p>
 
             <p class="contents_title_xxlarge_en">We Are Always Ready To <br> Take A Perfect Shot</p>
@@ -606,7 +609,7 @@
         </section><!-- hire -->
 
         <!-- for_your -->
-        <div class="for_your">
+        <div class="for_your" data-aos="fade-up" data-aos-duration="1000">
             <p class="for_your_title">For your project</p>
 
             <div class="for_your_item_wrap owl-carousel owl-theme">
@@ -718,5 +721,13 @@
                 <p class="copyright">Copyright &copy;Team Domingo</p>
             </div><!-- footer_btm -->
         </footer>
+
+        <!-- ----------------------------------- Smooth scroll ----------------------------------- -->
+        <script src="https://unpkg.com/lenis@1.2.3/dist/lenis.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/ScrollToPlugin.min.js"></script>
+        <script src="https://unpkg.com/split-type"></script>
+        <script src="js/smooth_scroll.js"></script>
     </body>
 </html>
